@@ -1,5 +1,7 @@
 # RightClickConvert
 
+![RightClickConvert: the "Convert to" submenu in the Windows right-click menu](docs/preview.png)
+
 Convert images, audio and video straight from the Windows right-click menu. Right-click a file, pick **Convert to → MP3** and the converted copy appears next to the original.
 
 - **100% offline & native.** Uses only what ships with Windows: WIC for images, Media Foundation for audio/video, and Microsoft Print to PDF. Nothing to download, no runtime to install.
