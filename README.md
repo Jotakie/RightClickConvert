@@ -27,14 +27,23 @@ Details:
 
 ## Install
 
-1. Download or clone this repo.
-2. Double-click **`Install.cmd`**.
+**One line:** paste this into PowerShell.
+
+```powershell
+irm https://raw.githubusercontent.com/Jotakie/RightClickConvert/main/web-install.ps1 | iex
+```
+
+**Or manually:** download or clone this repo, then double-click **`Install.cmd`**.
 
 On Windows 11 the menu is under **Show more options** (or press **Shift + Right-click**).
 
 ## Uninstall
 
-Double-click **`Uninstall.cmd`**. This removes the menu entries and `%LOCALAPPDATA%\RightClickConvert`.
+```powershell
+irm https://raw.githubusercontent.com/Jotakie/RightClickConvert/main/uninstall.ps1 | iex
+```
+
+Or double-click **`Uninstall.cmd`**. Either way, this removes the menu entries and `%LOCALAPPDATA%\RightClickConvert`.
 
 ## Command line
 
